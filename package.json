@@ -1,0 +1,53 @@
+{
+  "name": "@smith6423/react-accordion",
+  "version": "1.0.0",
+  "description": "Modern React component for smooth height animations - perfect for accordions, dropdowns, and collapsible content",
+  "main": "lib/accordion.js",
+  "style": "lib/accordion.css",
+  "types": "lib/accordion.d.ts",
+  "scripts": {
+    "clean": "rimraf lib",
+    "build": "tsc && npm run copy-css",
+    "copy-css": "copy src\\accordion.css lib\\accordion.css",
+    "prepublishOnly": "npm run clean && npm run build"
+  },
+  "author": "Custom React 18 Compatible",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "rimraf": "^5.0.0",
+    "typescript": "^5.0.0"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "dependencies": {
+    "tslib": "^2.0.0"
+  },
+  "files": [
+    "lib/**/*.js",
+    "lib/**/*.js.map",
+    "lib/**/*.css",
+    "lib/**/*.d.ts"
+  ],
+  "keywords": [
+    "react",
+    "accordion",
+    "animation",
+    "collapse",
+    "dropdown",
+    "transition",
+    "height",
+    "auto",
+    "dynamic",
+    "css",
+    "slide",
+    "smooth",
+    "ui",
+    "component"
+  ]
+}

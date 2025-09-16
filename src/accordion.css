@@ -1,0 +1,14 @@
+.react-accordion {
+  height: 0;
+  transition-property: none;
+  transition-duration: 0.5s;
+  transition-timing-function: ease-in-out;
+}
+
+.react-accordion.transitioning {
+  overflow-y: hidden;
+}
+
+.react-accordion.closed {
+  display: none;
+}
